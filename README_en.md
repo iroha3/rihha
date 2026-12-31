@@ -3,6 +3,8 @@
 
 <h1>Rihha</h1>
 
+**Minimalist Dida365 × `Pi Agent` async human-agent collaboration system.**
+
 [![License: AGPL-3.0-only](https://img.shields.io/badge/License-AGPL--3.0--only-blue.svg)](LICENSE)
 [![Latest Release](https://img.shields.io/github/v/release/iroha3/rihha)](https://github.com/iroha3/rihha/releases)
 [![Docs](https://img.shields.io/badge/docs-iroha3.github.io%2Frihha-e8634c)](https://iroha3.github.io/rihha/)
@@ -10,8 +12,6 @@
 [Docs](https://iroha3.github.io/rihha/) · [Changelog](https://github.com/iroha3/rihha/releases) · [Issues](https://github.com/iroha3/rihha/issues) · [中文](README.md)
 
 </div>
-
-**Minimalist async human-agent collaboration built on Dida365 (`dida-cli`) + `pi`.**  
 
 Built on [Dida365](https://dida365.com) as the cross-device human-agent control plane and [`Pi Agent`](https://pi.dev) as the autonomous executor with persistent sessions, the zero-dependency single-binary process [Rihha](https://iroha3.github.io/rihha/) connects the two: **drag a task card into the board and the agent moves the task forward automatically.**
 

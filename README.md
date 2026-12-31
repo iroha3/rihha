@@ -3,6 +3,8 @@
 
 <h1>Rihha</h1>
 
+**极简的滴答清单 × `Pi Agent` 异步人机协作系统。**
+
 [![License: AGPL-3.0-only](https://img.shields.io/badge/License-AGPL--3.0--only-blue.svg)](LICENSE)
 [![Latest Release](https://img.shields.io/github/v/release/iroha3/rihha)](https://github.com/iroha3/rihha/releases)
 [![Docs](https://img.shields.io/badge/docs-iroha3.github.io%2Frihha-e8634c)](https://iroha3.github.io/rihha/)
@@ -10,8 +12,6 @@
 [使用指南](https://iroha3.github.io/rihha/) · [更新日志](https://github.com/iroha3/rihha/releases) · [问题反馈](https://github.com/iroha3/rihha/issues) · [English](README_en.md)
 
 </div>
-
-**极简的滴答清单（`dida-cli`）× `pi` 异步人机协作系统。**
 
 以 [滴答清单](https://dida365.com) 作为跨端人机控制面，以 [`Pi Agent`](https://pi.dev) 作为带持久化会话的自治执行体，通过零依赖的单二进制进程 [Rihha](https://iroha3.github.io/rihha/) 连接两者：**把任务卡片拖进看板，智能体自动推进任务。**
 

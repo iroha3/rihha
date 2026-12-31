@@ -1,0 +1,10 @@
+bin/
+*.exe
+*.tmp
+website/node_modules/
+website/.vitepress/dist/
+website/.vitepress/dist-check/
+website/.vitepress/cache/
+.sync-deny
+.DS_Store
+Thumbs.db

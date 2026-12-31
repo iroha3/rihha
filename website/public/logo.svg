@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="rihha-grad" x1="14" y1="14" x2="114" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF7A59"/>
+      <stop offset="100%" stop-color="#D9483B"/>
+    </linearGradient>
+    <linearGradient id="rihha-card" x1="28" y1="30" x2="100" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#FFF2EE" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="108" height="108" rx="28" fill="url(#rihha-grad)"/>
+  <!-- Three minimalist Kanban columns -->
+  <rect x="26" y="34" width="20" height="44" rx="6" fill="url(#rihha-card)" opacity="0.55"/>
+  <rect x="54" y="34" width="20" height="60" rx="6" fill="url(#rihha-card)" opacity="0.82"/>
+  <rect x="82" y="34" width="20" height="36" rx="6" fill="url(#rihha-card)"/>
+  <!-- Check / spark dot on the delivered column -->
+  <circle cx="92" cy="84" r="9" fill="#FFE08A"/>
+  <path d="M88 84.2L90.8 87L96.5 81.2" stroke="#C63D2F" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

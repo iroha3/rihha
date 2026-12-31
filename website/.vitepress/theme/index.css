@@ -2,6 +2,11 @@
  * Rihha warm coral-terracotta palette — restful, crisp, high readability.
  */
 
+html {
+  /* Keep the scrollbar gutter reserved when the search modal locks body scroll. */
+  scrollbar-gutter: stable;
+}
+
 :root {
   --vp-c-brand-1: #d9483b;
   --vp-c-brand-2: #e8634c;
@@ -51,7 +56,6 @@
 
 .VPHero.VPHomeHero .heading .name {
   font-size: 32px;
-  line-height: 1.15;
   letter-spacing: -0.02em;
 }
 
